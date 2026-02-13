@@ -23,4 +23,4 @@ class WaterBottle(models.Model):
     Current_Quantity = models.IntegerField()
 
     def __str__(self):
-        return f"{self.SKU}, {self.Mouth_size}, {self.Size}, {self.Color} supplied by {self.Supplied_by} supplied by {self.Supplied_by.name}, Cost: {self.Current_Quantity}"
+        return f"{self.SKU}: {self.Brand}, {self.Mouth_size}, {self.Size}, {self.Color} supplied by {self.Supplied_by} supplied by {self.Supplied_by.name}, Cost: {self.Current_Quantity}"
